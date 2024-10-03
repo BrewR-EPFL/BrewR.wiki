@@ -5,7 +5,8 @@ This week's issue
 ## :balloon: Stand UP Meeting Prep
 ## Heeyoun
 - To do
+  - Write down your task for this week
   - Write user story
 
 - Done
-  - Create Wiki
+  - Write down what you have done since the last friday meeting
