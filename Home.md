@@ -1,2 +1,2 @@
 ## Meeting Log
-- [Meeting Log](Meeting‐Log)
+- [Meeting Log](https://github.com/BrewR-EPFL/BrewR/wiki/Meeting-Log)
