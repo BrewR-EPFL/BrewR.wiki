@@ -1,4 +1,1 @@
-## Issues
-- Define a clear code review process and set expectations for what a good pull request should look like
-- Agree on a communication protocol for handling complex merges or potential conflicts.
-- Create branch naming conventions (e.g., feature/feature-name, bugfix/issue-number, etc.)
+[Standup - Standup 1.pdf](https://github.com/user-attachments/files/17326933/Standup.-.Standup.1.pdf)
