@@ -7,5 +7,10 @@
 -  [Stand-up meetings](https://docs.google.com/spreadsheets/d/1xJOoHokpQ5tqlBXYsAETKi6DIlUeQYGUbd5erxqvGB4/edit?usp=sharing)
 -  [Sprint Retrospective](https://docs.google.com/spreadsheets/d/1LJzVECxtMmvI8n67zjs79cEWn7a3b_f6DXyYFzGZgvU/edit?usp=sharing)
 
--  [individual Retrospective]
+-  [Heeyoun-individual Retrospective](https://docs.google.com/spreadsheets/d/1jsJR65eu0AAx5mwf9kAmZbl3pLxD_noefGMtxL6CoPM/edit?usp=sharing)
+-  [Jaeyi-individual Retrospective](https://docs.google.com/spreadsheets/d/1Y2-Y-ChxYp0koJnbGI_HfGjPzItd5xTYLCWiBgc1mtc/edit?usp=sharing)
+-  [Lei-individual Retrospective](https://docs.google.com/spreadsheets/d/1gRb-QepiyXXq_fOMWUY_zWKNw88lu_rQ8JVSUMwb9wQ/edit?usp=sharing)
+-  [Nathnael-individual Retrospective](https://docs.google.com/spreadsheets/d/1K0mDPxz_DidEOw8MuW4R4oIv8BjQTuXKcojwU1wilag/edit?usp=sharing)
+-  [Pablo-individual Retrospective](https://docs.google.com/spreadsheets/d/1CAtPSvLnlq4LYubZ2XFjTxKvjqVajIbG7ti8DjZmO00/edit?usp=sharing)
+-  [Yixiao-individual Retrospective](https://docs.google.com/spreadsheets/d/1ByaJelvzCUll4DgOlY8p14eSgEaQvQb1ZfTvJT5pqyo/edit?usp=sharing)
 
