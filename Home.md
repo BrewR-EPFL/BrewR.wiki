@@ -12,5 +12,6 @@
 -  [Lei-individual Retrospective](https://docs.google.com/spreadsheets/d/1gRb-QepiyXXq_fOMWUY_zWKNw88lu_rQ8JVSUMwb9wQ/edit?usp=sharing)
 -  [Nathnael-individual Retrospective](https://docs.google.com/spreadsheets/d/1K0mDPxz_DidEOw8MuW4R4oIv8BjQTuXKcojwU1wilag/edit?usp=sharing)
 -  [Pablo-individual Retrospective](https://docs.google.com/spreadsheets/d/1CAtPSvLnlq4LYubZ2XFjTxKvjqVajIbG7ti8DjZmO00/edit?usp=sharing)
+-  [Tsogt-individual Retrospective]()
 -  [Yixiao-individual Retrospective](https://docs.google.com/spreadsheets/d/1ByaJelvzCUll4DgOlY8p14eSgEaQvQb1ZfTvJT5pqyo/edit?usp=sharing)
 
