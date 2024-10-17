@@ -6,7 +6,7 @@
 ## Scrum Process Document
 -  [Stand-up meetings](https://docs.google.com/spreadsheets/d/1xJOoHokpQ5tqlBXYsAETKi6DIlUeQYGUbd5erxqvGB4/edit?usp=sharing)
 -  [Sprint Retrospective](https://docs.google.com/spreadsheets/d/1LJzVECxtMmvI8n67zjs79cEWn7a3b_f6DXyYFzGZgvU/edit?usp=sharing)
-
+## individual Retrospectives
 -  [Heeyoun-individual Retrospective](https://docs.google.com/spreadsheets/d/1jsJR65eu0AAx5mwf9kAmZbl3pLxD_noefGMtxL6CoPM/edit?usp=sharing)
 -  [Jaeyi-individual Retrospective](https://docs.google.com/spreadsheets/d/1Y2-Y-ChxYp0koJnbGI_HfGjPzItd5xTYLCWiBgc1mtc/edit?usp=sharing)
 -  [Lei-individual Retrospective](https://docs.google.com/spreadsheets/d/1gRb-QepiyXXq_fOMWUY_zWKNw88lu_rQ8JVSUMwb9wQ/edit?usp=sharing)
