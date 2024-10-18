@@ -2,6 +2,7 @@
 -  [M1](https://www.figma.com/design/b3jZ9RRrXjnSGmbay1ONA3/BrewR-APP-Original?version-id=6879157396&node-id=0-1&node-type=canvas&t=74RvAUY1AMBj1Kih-0)
 
 ## Architecture Diagram
+-  [Architecture Diagram]
 
 ## Scrum Process Document
 -  [Stand-up meetings](https://docs.google.com/spreadsheets/d/1xJOoHokpQ5tqlBXYsAETKi6DIlUeQYGUbd5erxqvGB4/edit?usp=sharing)
