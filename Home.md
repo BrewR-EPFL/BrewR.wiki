@@ -1,6 +1,7 @@
 ## Figma
 -  [M1](https://www.figma.com/design/b3jZ9RRrXjnSGmbay1ONA3/BrewR-APP-Original?version-id=6879157396&node-id=3-6&node-type=canvas&t=JX8b8XS70bQNK3XG-0)
 -  [M2](https://www.figma.com/design/b3jZ9RRrXjnSGmbay1ONA3/BrewR-APP-Original?version-id=2150948114661024962&node-id=3-6&node-type=canvas&t=1yT7TRQakhQuCFsd-0)
+-  [M3](https://www.figma.com/design/b3jZ9RRrXjnSGmbay1ONA3/BrewR-APP-Original?node-id=3-6&t=Yh62dWZevQh1gsCP-1)
 
 ## Architecture Diagram
 -  [Architecture Diagram](https://github.com/user-attachments/assets/7211ff68-6091-4d46-9c54-702444cf575c)
