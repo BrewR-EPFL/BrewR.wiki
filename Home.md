@@ -3,8 +3,7 @@
 -  [M2](https://www.figma.com/design/b3jZ9RRrXjnSGmbay1ONA3/BrewR-APP-Original?version-id=2150948114661024962&node-id=3-6&node-type=canvas&t=1yT7TRQakhQuCFsd-0)
 
 ## Architecture Diagram
--  [Architecture Diagram]
-![Architecture Diagram ms3](https://github.com/user-attachments/assets/5c156c67-41fc-41d8-9b6a-193fc8bd3ade)
+-  [Architecture Diagram](https://github.com/user-attachments/assets/5c156c67-41fc-41d8-9b6a-193fc8bd3ade)
 
 
 
