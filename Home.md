@@ -23,3 +23,4 @@ https://github.com/BrewR-EPFL/BrewR/actions/runs/11395837691
 ## Build APK - Milestone 2
 https://github.com/BrewR-EPFL/BrewR/actions/runs/11847845123
 ## Build APK - Milestone 3
+https://github.com/BrewR-EPFL/BrewR/actions/runs/12425670227
